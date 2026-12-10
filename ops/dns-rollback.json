@@ -1,0 +1,8 @@
+{
+  "scope": "Website proxy settings only; preserve API, mail, MX, TXT and all other records",
+  "records": [
+    {"type":"CNAME","name":"buildassistai.com","content":"buildassist-staging-web.onrender.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"www.buildassistai.com","content":"buildassist-staging-web.onrender.com","proxied":false,"ttl":1}
+  ],
+  "rollback": "Remove only the consulting Worker routes, then restore these two records to DNS only. The original Render web service stays intact."
+}
