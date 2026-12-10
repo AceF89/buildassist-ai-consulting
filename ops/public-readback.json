@@ -1,0 +1,86 @@
+[
+  {
+    "host": "buildassistai.com",
+    "path": "/",
+    "status": 200,
+    "marketing": true,
+    "expectedMarketing": true,
+    "bytes": 18574,
+    "expectedContent": true
+  },
+  {
+    "host": "www.buildassistai.com",
+    "path": "/",
+    "status": 200,
+    "marketing": true,
+    "expectedMarketing": true,
+    "bytes": 18574,
+    "expectedContent": true
+  },
+  {
+    "host": "buildassistai.com",
+    "path": "/assets/consulting.css",
+    "status": 200,
+    "marketing": true,
+    "expectedMarketing": true,
+    "bytes": 22445
+  },
+  {
+    "host": "buildassistai.com",
+    "path": "/consulting-privacy.html",
+    "status": 200,
+    "marketing": true,
+    "expectedMarketing": true,
+    "bytes": 2688
+  },
+  {
+    "host": "buildassistai.com",
+    "path": "/privacy",
+    "status": 404,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 50
+  },
+  {
+    "host": "buildassistai.com",
+    "path": "/terms",
+    "status": 404,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 50
+  },
+  {
+    "host": "buildassistai.com",
+    "path": "/admin/login",
+    "status": 404,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 50
+  },
+  {
+    "host": "api.buildassistai.com",
+    "path": "/actuator/health",
+    "status": 200,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 198,
+    "health": "UP"
+  },
+  {
+    "host": "api.buildassistai.com",
+    "path": "/api/features/status",
+    "status": 200,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 636,
+    "screeningHidden": true
+  },
+  {
+    "host": "mail.buildassistai.com",
+    "path": "/webmail/",
+    "status": 200,
+    "marketing": false,
+    "expectedMarketing": false,
+    "bytes": 7182
+  }
+]

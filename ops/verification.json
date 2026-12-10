@@ -1,0 +1,48 @@
+{
+  "checkedUtc": "2026-12-10T18:26:48.959001+00:00",
+  "website": "https://buildassistai.com/",
+  "www": "https://www.buildassistai.com/",
+  "repository": "https://github.com/AceF89/buildassist-ai-consulting",
+  "pagesOrigin": "https://acef89.github.io/buildassist-ai-consulting/",
+  "githubPagesStatus": "built",
+  "worker": "buildassist-consulting",
+  "workerVersion": "72fc53b7-adb9-4753-82b2-8e74169ffac6",
+  "workerSourceSha256": "829b1702ed4615cc3b77bb585accc73fb792b36f5d3fe2fc738c22be89af617c",
+  "theme": "Light porcelain / silver / deep green / fresh green",
+  "checks": {
+    "desktopVisual": "PASS",
+    "mobile390": "PASS",
+    "mobile320": "PASS",
+    "tablet768": "PASS after breakpoint adjustment",
+    "navigation": "PASS",
+    "processTabs": "PASS (mouse and arrow keyboard)",
+    "faqExpansion": "PASS",
+    "requiredInquiryFields": "PASS",
+    "inquiryDraftFallback": "PASS; external mail-app navigation is blocked by browser automation policy, not counted as a real sent-email test",
+    "localAssets": "PASS",
+    "browserConsoleErrors": 0,
+    "scriptSyntax": "PASS",
+    "routeIsolation": "PASS",
+    "apiHealth": "UP",
+    "backgroundChecksEnabled": false,
+    "webmailHttps": 200,
+    "apiDns": "82.180.163.67",
+    "mailDns": "82.180.163.67",
+    "mx": "10 mail.buildassistai.com.",
+    "existingWebRoutes": "Match unchanged Render origin: intentional unreleased-web 404 responses"
+  },
+  "domainChanges": {
+    "buildassistai.com": "Existing CNAME retained; proxy changed false to true",
+    "www.buildassistai.com": "Existing CNAME retained; proxy changed false to true",
+    "workerRoutes": [
+      "buildassistai.com/*",
+      "www.buildassistai.com/*"
+    ],
+    "otherRecordsChanged": false,
+    "zoneTlsMode": "Existing Full / Automatic unchanged"
+  },
+  "realPaymentsChanged": false,
+  "realBackgroundChecksChanged": false,
+  "appPublicRelease": false,
+  "paidSubscriptionAdded": false
+}

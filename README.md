@@ -28,3 +28,20 @@ The form prepares a `mailto:` draft, shows a copyable brief fallback, and never 
 The application scenarios are explicitly illustrative, not client case studies. No customers, testimonials, certifications or results have been invented. The site policies are separate from the application's existing terms/privacy routes.
 
 Fonts: Manrope and Instrument Serif, licensed under SIL OFL (copies in assets). Artwork was generated for this site. Respect `prefers-reduced-motion`; tab controls support arrow keys, Home and End; navigation and native FAQ controls work with a keyboard.
+
+## Live verification — December 10, 2026
+
+Live: **https://buildassistai.com/** and **https://www.buildassistai.com/**. GitHub Pages origin is built and serves the same site over HTTPS. Cloudflare Worker version `72fc53b7-adb9-4753-82b2-8e74169ffac6` supplies only the marketing facade.
+
+Desktop, 390px/320px phone and corrected 768px tablet layouts were visually inspected. Navigation, stage tabs (including arrow-key selection), FAQ expansion, required form fields and the generated inquiry fallback passed. No browser console errors were observed. Browser automation blocks `mailto:` handoff, so a real email-send test is not claimed or attempted; no message was sent. Fonts and original artwork are local; no analytics or third-party client scripts are loaded.
+
+API health UP; screening false; webmail 200. API/mail A records remain `82.180.163.67`; MX remains `10 mail.buildassistai.com`. Existing `/privacy`, `/terms`, `/admin/login` and synthetic payment-path requests retain the original Render response: “The web application is not publicly available yet.” They were intentionally not enabled or replaced by consulting policies. No app backend/payment/screening configuration was modified.
+
+The only DNS mutations were enabling the proxy on the **existing** apex and www CNAME records; both still point to `buildassist-staging-web.onrender.com`. The account's existing Full/Automatic TLS mode was left unchanged. Cloudflare is the reversible facade, while the static website is hosted on GitHub Pages. No paid plan or subscription was added.
+
+- [Verification](ops/verification.json)
+- [Public readback](ops/public-readback.json)
+- [Offline routing checks](ops/verify-routing.mjs)
+- [Rollback record](ops/dns-rollback.json)
+
+Full DNS zone export retained privately in the owner's Downloads and local temporary backup; it is not published in this repository.

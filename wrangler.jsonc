@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "buildassist-consulting",
+  "account_id": "8556f43681c3344b4cd4772c285c1033",
+  "main": "ops/worker.mjs",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  },
+  "routes": [
+    {
+      "pattern": "buildassistai.com/*",
+      "zone_name": "buildassistai.com"
+    },
+    {
+      "pattern": "www.buildassistai.com/*",
+      "zone_name": "buildassistai.com"
+    }
+  ]
+}
